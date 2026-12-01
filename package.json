@@ -46,7 +46,7 @@
     "cors": "^2.8.6",
     "debug": "^4.4.3",
     "express": "^5.2.1",
-    "express-handlebars": "^9.0.1",
+    "express-handlebars": "^9.0.6",
     "passport": "^0.7.0"
   },
   "devDependencies": {
